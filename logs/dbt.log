@@ -1,0 +1,30 @@
+[0m13:44:27.647630 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F605152B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F5E21CF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F60EAF610>]}
+
+
+============================== 13:44:27.670252 | 29de76a8-858f-42f8-bab0-0446d6c000ec ==============================
+[0m13:44:27.670252 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:44:27.670834 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Vivek\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init logistics_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:44:27.964834 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Vivek\.dbt
+[0m13:44:27.974094 [debug] [MainThread]: Starter project path: E:\projects\wink\.venv\Lib\site-packages\dbt\include\starter_project
+[0m13:44:27.993760 [info ] [MainThread]: 
+Your new dbt project "logistics_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:44:27.994338 [info ] [MainThread]: Setting up your profile.
+[0m13:45:50.077653 [info ] [MainThread]: Profile logistics_dbt written to C:\Users\Vivek\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:45:50.078525 [debug] [MainThread]: Command `dbt init` succeeded at 13:45:50.078432 after 82.51 seconds
+[0m13:45:50.078772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F6267AEA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F62620CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028F6234FBD0>]}
+[0m13:45:50.079037 [debug] [MainThread]: Flushing usage events
+[0m13:45:51.307213 [debug] [MainThread]: An error was encountered while trying to flush usage events

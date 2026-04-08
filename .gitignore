@@ -1,0 +1,20 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and Data Files
+*.db
+*.sqlite3
+data/raw/
+eta_model.pkl
+
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db

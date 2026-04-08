@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: gold_shipments
+    description: "Clean, combined table of shipments and their current status."
+    columns:
+      - name: order_id
+        description: "The primary key for this table"
+        tests:
+          - unique
+          - not_null
